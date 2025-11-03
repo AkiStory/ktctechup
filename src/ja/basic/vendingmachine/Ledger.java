@@ -2,8 +2,10 @@ package ja.basic.vendingmachine;
 
 import java.time.LocalDateTime;
 
-public record Ledger(LocalDateTime date, int sales) {
-
+public record Ledger(
+	LocalDateTime date,
+	int sales
+) {
 	@Override
 	public String toString() {
 		return date.withNano(0) + " : " + sales + "원";
